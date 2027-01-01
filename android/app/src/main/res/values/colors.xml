@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="colorPrimary">#101312</color>
+    <color name="colorPrimaryDark">#101312</color>
+    <color name="colorAccent">#B8F28B</color>
+    <color name="midnightBackground">#101312</color>
+    <color name="midnightSurface">#1B211F</color>
+    <color name="midnightText">#F5F7F4</color>
+</resources>

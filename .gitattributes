@@ -1,0 +1,18 @@
+# Mark compiled/synced Android web bundles as generated so GitHub Languages highlights TypeScript
+android/app/src/main/assets/** linguist-generated=true
+android/gradle/** linguist-vendored=true
+android/gradlew linguist-vendored=true
+android/gradlew.bat linguist-vendored=true
+dist/** linguist-generated=true
+*.min.js linguist-generated=true
+*.min.css linguist-generated=true
+
+# Normalize line endings
+* text=auto
+*.sh text eol=lf
+*.bat text eol=crlf
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.ico binary
+*.woff2 binary

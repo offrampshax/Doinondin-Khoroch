@@ -4,7 +4,7 @@ interface BrandMarkProps {
   size?: 'sm' | 'md' | 'lg';
 }
 
-const APP_ICON_PATH = '/assets/aistudio/Gemini_Generated_Image_a64d2523.jpeg';
+const APP_ICON_PATH = '/icons/icon-192.png';
 
 export function BrandMark({ size = 'md' }: BrandMarkProps) {
   const [imgError, setImgError] = useState(false);
